@@ -12,21 +12,10 @@ export const notices: Notice[] = [
     url: "https://www.forestcircuit.co.uk/events#christmas-bazaar-winchester-road-2026",
   },
   {
-    slug: "norman-grigg-night-of-tributes",
-    title: "Night of Tributes for the Revd Norman Grigg",
-    summary:
-      "Join Walworth Methodist Church online on Friday 27 November at 6.30pm to share memories of Norman. The Zoom link is in the full notice.",
-    // Comes down by itself after Friday. Points at the thanksgiving post,
-    // which carries the Zoom details alongside the service and donations.
-    deadline: "2026-11-27",
-    label: "Fri 27 Nov, 6.30pm",
-    url: "https://www.forestcircuit.co.uk/news/norman-grigg-thanksgiving",
-  },
-  {
     slug: "norman-grigg-thanksgiving",
     title: "Thanksgiving for Norman Grigg",
     summary:
-      "Tuesday 1 December at 3.30pm, at Walworth Methodist Church in Southwark. The full notice has directions, and how to give to All We Can in Norman's memory.",
+      "Tuesday 1 December at 3.30pm, at Walworth Methodist Church in Southwark or online. The full notice has directions, links to watch the service and the 10am funeral, and how to give in Norman's memory.",
     // Comes down by itself after the service. No highlight line: the orange
     // callout suits an opportunity, not a funeral.
     deadline: "2026-12-01",
