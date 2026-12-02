@@ -3,33 +3,20 @@ import type { Post } from "@/lib/types";
 export const posts: Post[] = [
   {
     slug: "norman-grigg-thanksgiving",
-    title: "A service of thanksgiving for Norman Grigg",
+    title: "Giving thanks for the Revd Norman Grigg",
     excerpt:
-      "We will give thanks for Norman's life at Walworth Methodist Church in Southwark on Tuesday 1 December at 3.30pm, in person or online. Here is how to join and how to get there.",
+      "Norman's funeral and service of thanksgiving took place on 1 December. Donations in his memory are warmly welcomed for All We Can.",
     body: [
-      "Norman was much loved and deeply respected across the Forest Circuit, and many of us will want to be there to give thanks for his life.",
-      "## Service of thanksgiving, Tuesday 1 December, 3.30pm",
-      "A memorial service celebrating Norman's life will be held at 3.30pm at Walworth Methodist Church, 54 Camberwell Road, London SE5 0EW. Everyone is welcome, in person or online. [Open the church in Google Maps](https://www.google.com/maps/search/?api=1&query=Walworth+Methodist+Church%2C+54+Camberwell+Road%2C+London+SE5+0EW).",
-      "[Watch the service on Walworth's YouTube channel](https://www.youtube.com/@walworthmethodistchurch)",
-      "## Funeral service, Tuesday 1 December, 10am",
-      "The funeral on Tuesday morning is by invitation only, but everyone is welcome to join online.",
-      "[Watch the funeral live online](https://www.shealolin.co.uk/norman-grigg)",
+      "Norman was much loved and deeply respected across the Forest Circuit, and we give thanks for his life, his faith and all he gave to so many.",
+      "His funeral and a service of thanksgiving celebrating his life took place on Tuesday 1 December, at Walworth Methodist Church in Southwark. Please continue to hold Norman's family in your prayers.",
       "## Donations in Norman's memory",
       "In loving memory of the Revd Norman Grigg, donations in lieu of flowers are warmly welcomed for All We Can, the Methodist charity working alongside local communities around the world to tackle poverty and injustice. It is a fitting way to honour Norman's lifelong dedication to faith and global service.",
       "[Give in Norman's memory on JustGiving](https://www.justgiving.com/page/rev-norman-grigg)",
-      "## Getting there",
-      "The church is in south London, about an hour from most of our churches by public transport, so please allow plenty of time.",
-      "## By Tube",
-      "The nearest stations are Elephant & Castle (Northern and Bakerloo lines) and Kennington (Northern line). From Elephant & Castle it is a short bus ride, or about 15 to 20 minutes on foot. From Kennington it is about 15 to 20 minutes on foot.",
-      "## By bus",
-      "Buses 12, 35, 40, 68, 148, 171, 176 and 468 all run from Elephant & Castle down Walworth Road to Camberwell Road, in about five minutes. Get off at Westmoreland Road or at Camberwell Road / Albany Road; the church is on Camberwell Road, a few minutes' walk from either stop. Bus 42 also stops at Camberwell Road / Albany Road.",
-      "## From around the circuit",
-      "From Leytonstone, Leyton, Snaresbrook, South Woodford, Woodford or Loughton: take the Central line to Bank, then the Northern line to Elephant & Castle.",
-      "From Walthamstow: take the Victoria line to Oxford Circus, then the Bakerloo line to Elephant & Castle, the end of the line.",
-      "From Chingford or Highams Park: take the Weaver line (London Overground) to Liverpool Street, then bus 35, which runs all the way to Camberwell Road.",
-      "For live times and step-free routes, use the [TfL Journey Planner](https://tfl.gov.uk/plan-a-journey/). If you are driving, please check the parking restrictions on nearby streets before you set off.",
     ],
-    coverImage: "/images/news-norman-grigg-thanksgiving.png",
+    // Was the service notice, with directions and livestream links, until
+    // the services on 1 December; now a short tribute. The slug is kept so
+    // links already shared still work.
+    coverImage: "/images/news-norman-grigg-tribute.png",
     // A typographic graphic, not a photograph, so it is shown whole.
     coverFit: "contain",
     publishedAt: "2026-11-12",
