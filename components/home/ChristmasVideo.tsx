@@ -1,4 +1,3 @@
-import { ExternalLink } from "lucide-react";
 import { YouTubeEmbed } from "@/components/ui/YouTubeEmbed";
 
 /**
@@ -22,18 +21,12 @@ export function ChristmasVideo() {
           >
             {TITLE}
           </h2>
-          <p className="mb-5 max-w-md text-[var(--text-body)]" style={{ fontSize: "var(--text-lead)" }}>
-            A short film from the Methodist Church in Britain for the Christmas season. Press play to watch here.
+          <p className="mb-4 max-w-md text-[var(--text-body)]" style={{ fontSize: "var(--text-lead)" }}>
+            A short film from the Methodist Church in Britain for the Christmas season.
           </p>
-          <a
-            href={`https://www.youtube.com/watch?v=${VIDEO_ID}`}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-600 hover:text-forest-700"
-          >
-            Watch on YouTube
-            <ExternalLink size={14} aria-hidden="true" />
-          </a>
+          <p className="max-w-md font-semibold text-[var(--text-heading)]">
+            It&apos;s great to see young Dean from our Winchester Road church featured.
+          </p>
         </div>
         <YouTubeEmbed id={VIDEO_ID} title={TITLE} />
       </div>
