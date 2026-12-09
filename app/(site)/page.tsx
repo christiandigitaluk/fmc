@@ -9,6 +9,7 @@ import { NoticeStrip } from "@/components/news/NoticeStrip";
 import { getChurches, getPosts, getNotices, getEvents } from "@/lib/content";
 import { FeaturedEvent } from "@/components/home/FeaturedEvent";
 import { ChristmasPromo } from "@/components/home/ChristmasPromo";
+import { EventPosterWidget } from "@/components/home/EventPosterWidget";
 import { cn } from "@/lib/cn";
 import { BASE_OPEN_GRAPH, HOME_TITLE, SITE_DESCRIPTION } from "@/lib/seo";
 import type { Metadata } from "next";
@@ -171,6 +172,25 @@ export default async function HomePage() {
           <NoticeStrip notices={notices} />
         </div>
       </section>
+
+      {/* Leytonstone's Christmas poster, which people asked to see on the
+          site, leading to every church's services. Retires itself after the
+          New Year's Eve watchnight; swap the details (and the id) for the
+          next one. */}
+      <EventPosterWidget
+        id="christmas-2026-leytonstone-poster"
+        badge="Christmas services"
+        lead="This Christmas"
+        title="carols and services across the circuit"
+        endsAt="2027-01-01T00:00:00"
+        cta={{ label: "See all Christmas services", href: "/christmas" }}
+        poster={{
+          src: "/images/christmas-2026-leytonstone-poster.webp",
+          width: 1280,
+          height: 1600,
+          alt: "Leytonstone Methodist Church Christmas services: Carol Service, Sunday 20 December at 11am; Celebration Service, Christmas Day at 10am; Watchnight Service, Thursday 31 December at 11pm. 578 High Road, Leytonstone, London E11 3DA.",
+        }}
+      />
     </>
   );
 }

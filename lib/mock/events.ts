@@ -299,6 +299,7 @@ export const events: CircuitEvent[] = [
     churchSlug: "leytonstone",
     description:
       "Join Leytonstone for a joyful carol service as Christmas draws near.",
+    image: "/images/christmas-2026-leytonstone-poster.webp",
     season: "christmas",
   },
   {
@@ -310,6 +311,7 @@ export const events: CircuitEvent[] = [
     churchSlug: "leytonstone",
     description:
       "Celebrate the birth of Jesus on Christmas morning.",
+    image: "/images/christmas-2026-leytonstone-poster.webp",
     season: "christmas",
   },
   {
@@ -321,6 +323,7 @@ export const events: CircuitEvent[] = [
     churchSlug: "leytonstone",
     description:
       "See in the New Year with prayer and worship.",
+    image: "/images/christmas-2026-leytonstone-poster.webp",
     season: "christmas",
   },
   {
