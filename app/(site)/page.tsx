@@ -9,6 +9,7 @@ import { NoticeStrip } from "@/components/news/NoticeStrip";
 import { getChurches, getPosts, getNotices, getEvents } from "@/lib/content";
 import { FeaturedEvent } from "@/components/home/FeaturedEvent";
 import { ChristmasPromo } from "@/components/home/ChristmasPromo";
+import { ChristmasVideo } from "@/components/home/ChristmasVideo";
 import { EventPosterWidget } from "@/components/home/EventPosterWidget";
 import { cn } from "@/lib/cn";
 import { BASE_OPEN_GRAPH, HOME_TITLE, SITE_DESCRIPTION } from "@/lib/seo";
@@ -38,6 +39,9 @@ export default async function HomePage() {
   // getEvents drops events once they have ended, so this goes undefined, and
   // the spotlight disappears, as soon as the bazaar is over. Swap the slug
   // (and the copy below) for the next major event.
+  const christmasServices = events
+    .filter((e) => e.season === "christmas")
+    .sort((a, b) => a.startDateTime.localeCompare(b.startDateTime));
   const featured = events.find((e) => e.slug === "christmas-bazaar-winchester-road-2026");
   const areas = Array.from(new Set(churches.map((c) => c.area))).sort();
   const latestPosts = posts.slice(0, 3);
@@ -60,12 +64,8 @@ export default async function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
       <Hero />
       <FindAChurchBar areas={areas} />
-      <ChristmasPromo
-        services={events
-          .filter((e) => e.season === "christmas")
-          .sort((a, b) => a.startDateTime.localeCompare(b.startDateTime))}
-        churches={churches}
-      />
+      <ChristmasPromo services={christmasServices} churches={churches} />
+      {christmasServices.length > 0 && <ChristmasVideo />}
       {featured && (
         <FeaturedEvent
           event={featured}

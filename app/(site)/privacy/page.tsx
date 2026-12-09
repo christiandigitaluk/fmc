@@ -56,7 +56,8 @@ export default function PrivacyPage() {
             understand which pages are useful, we count visits with Vercel Web Analytics, which doesn&apos;t use
             cookies and doesn&apos;t identify you: it records things like the page viewed, the referring site, and
             your country and type of device, only as anonymous totals. The site doesn&apos;t use advertising or
-            marketing cookies.
+            marketing cookies. Videos on the site come from YouTube in its privacy-enhanced mode: nothing is
+            loaded from YouTube until you press play, and once you do, YouTube&apos;s own privacy policy applies.
           </p>
           <div className="flex flex-col gap-4">
             <div className="rounded-[10px] border-2 border-ink-900 bg-forest-100 p-5">
