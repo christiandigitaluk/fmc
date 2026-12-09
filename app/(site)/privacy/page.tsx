@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-const LAST_UPDATED = "17 August 2026";
+const LAST_UPDATED = "9 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -52,8 +52,11 @@ export default function PrivacyPage() {
             What we collect, and why
           </h2>
           <p className="mb-4">
-            We only collect what you give us directly through the forms on this site. There&apos;s no tracking or
-            analytics running in the background, and the site doesn&apos;t use advertising or marketing cookies.
+            We only collect personal information that you give us directly through the forms on this site. To
+            understand which pages are useful, we count visits with Vercel Web Analytics, which doesn&apos;t use
+            cookies and doesn&apos;t identify you: it records things like the page viewed, the referring site, and
+            your country and type of device, only as anonymous totals. The site doesn&apos;t use advertising or
+            marketing cookies.
           </p>
           <div className="flex flex-col gap-4">
             <div className="rounded-[10px] border-2 border-ink-900 bg-forest-100 p-5">

@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { NewsletterSignup } from "@/components/layout/NewsletterSignup";
@@ -21,6 +22,9 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       </main>
       <NewsletterSignup />
       <Footer settings={settings} />
+      {/* Vercel Web Analytics: cookie-free page counts. Here rather than in
+          the root layout so Sanity Studio (/studio) visits aren't counted. */}
+      <Analytics />
     </div>
   );
 }
