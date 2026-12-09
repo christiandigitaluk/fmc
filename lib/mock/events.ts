@@ -154,8 +154,8 @@ export const events: CircuitEvent[] = [
     image: "/images/advent-sunday-2026-poster.webp",
   },
   // Advent and Christmas 2026. Sent by Revd Stephanie Njeru for Leyton Trinity,
-  // Lighthouse and Winchester Road; Cann Hall's and Leytonstone's posters; and
-  // Woodford's list. Listed on
+  // Lighthouse and Winchester Road; Cann Hall's, Leytonstone's and Trinity Debden's
+  // posters; and Woodford's list. Listed on
   // /christmas as well as the events page, through `season`.
   {
     slug: "christmas-2026-winchester-road-pop-up-nativity",
@@ -354,6 +354,39 @@ export const events: CircuitEvent[] = [
     churchSlug: "woodford",
     description:
       "Christmas morning worship led by Revd Kong Ching Hii.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-trinity-debden-christingle",
+    title: "Christingle",
+    category: "Special Services",
+    startDateTime: "2026-12-13T10:30:00",
+    endDateTime: "2026-12-13T11:30:00",
+    churchSlug: "loughton-trinity",
+    description:
+      "A Christingle service for the whole family. Fun, free and family-friendly.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-trinity-debden-nativity",
+    title: "Nativity Service",
+    category: "Special Services",
+    startDateTime: "2026-12-20T10:30:00",
+    endDateTime: "2026-12-20T11:30:00",
+    churchSlug: "loughton-trinity",
+    description:
+      "The Christmas story told for all ages. Fun, free and family-friendly.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-trinity-debden-carols-by-candlelight",
+    title: "Carols by Candlelight",
+    category: "Special Services",
+    startDateTime: "2026-12-24T16:00:00",
+    endDateTime: "2026-12-24T17:00:00",
+    churchSlug: "loughton-trinity",
+    description:
+      "Carols by candlelight for all ages on Christmas Eve. Fun, free and family-friendly.",
     season: "christmas",
   },
 ];
