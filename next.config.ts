@@ -46,6 +46,13 @@ const nextConfig: NextConfig = {
       // The autumn plan PDF was retired when the winter plan went up. Printed
       // notices and saved links still point at it, so send them to the
       // current plan rather than a 404.
+      // Encounter Together in Brazil closed for applications on 27 November
+      // 2026 and its post came down; the link had gone out to stewards.
+      {
+        source: "/news/encounter-together-in-brazil",
+        destination: "/news",
+        permanent: false,
+      },
       {
         source: "/documents/preaching-plan-sept-nov-2026.pdf",
         destination: "/documents/preaching-plan-dec-2026-feb-2027.pdf",
