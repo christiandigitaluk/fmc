@@ -2,6 +2,22 @@ import type { Post } from "@/lib/types";
 
 export const posts: Post[] = [
   {
+    slug: "christmas-across-the-circuit-2026",
+    title: "Christmas across the circuit",
+    excerpt:
+      "Carols, nativities, Christingles and Christmas Day worship at our churches, from 13 to 31 December. Everyone's welcome.",
+    body: [
+      "From candlelit carols and nativities to Christingles and Christmas Day worship, there's a warm welcome waiting at our churches this Christmas.",
+      "Services run from Sunday 13 December right through to the New Year's Eve watchnight, so wherever you live in the circuit, there's one near you. Bring family and friends, whether you come every week or it's your first time.",
+      "[See every Christmas service, with times, places and add to calendar](/christmas)",
+    ],
+    // A designed graphic with its own text, so it is shown whole.
+    coverImage: "/images/news-christmas-across-the-circuit-2026.jpg",
+    coverFit: "contain",
+    publishedAt: "2026-12-09",
+    tags: ["Circuit news", "Christmas"],
+  },
+  {
     slug: "norman-grigg-thanksgiving",
     title: "Giving thanks for the Revd Norman Grigg",
     excerpt:
