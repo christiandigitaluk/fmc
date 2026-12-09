@@ -12,6 +12,13 @@ export interface CardProps {
    * card's white text/badges need to sit directly on top, or for visual
    * consistency across a set of stock photos with varying brightness. */
   imageOverlay?: boolean;
+  /**
+   * "contain" shows the whole image, for a designed graphic with its own text
+   * that cropping would cut (a post's coverFit). The spare space is filled
+   * with a blurred copy of the same image rather than a flat band, so it
+   * suits any graphic's colours. Defaults to "cover", which fills the frame.
+   */
+  imageFit?: "cover" | "contain";
   footer?: React.ReactNode;
   href?: string;
   tone?: CardTone;
@@ -54,6 +61,7 @@ export function Card({
   title,
   image,
   imageOverlay,
+  imageFit = "cover",
   footer,
   href,
   tone = "cream",
@@ -65,7 +73,21 @@ export function Card({
     <>
       {image && (
         <div className="relative aspect-[3/2] w-full overflow-hidden rounded-t-[8px] border-b-2 border-ink-900">
-          <Image src={image} alt="" fill sizes={sizes} className="object-cover" />
+          {imageFit === "contain" ? (
+            <>
+              <Image
+                src={image}
+                alt=""
+                fill
+                sizes={sizes}
+                aria-hidden="true"
+                className="scale-125 object-cover blur-2xl brightness-90"
+              />
+              <Image src={image} alt="" fill sizes={sizes} className="object-contain" />
+            </>
+          ) : (
+            <Image src={image} alt="" fill sizes={sizes} className="object-cover" />
+          )}
           {imageOverlay && (
             <div
               className="absolute inset-0"

@@ -29,6 +29,7 @@ export default async function NewsPage() {
             key={post.slug}
             href={`/news/${post.slug}`}
             image={post.coverImage}
+            imageFit={post.coverFit}
             eyebrow={new Date(post.publishedAt).toLocaleDateString("en-GB", {
               day: "numeric",
               month: "long",
