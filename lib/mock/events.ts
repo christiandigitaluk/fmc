@@ -153,4 +153,207 @@ export const events: CircuitEvent[] = [
       "A reflective, prayerful circuit service for Advent Sunday, watching and praying for the coming of Christ and his kingdom. Everyone from across the circuit is warmly welcome.",
     image: "/images/advent-sunday-2026-poster.webp",
   },
+  // Advent and Christmas 2026. Sent by Revd Stephanie Njeru for Leyton Trinity,
+  // Lighthouse and Winchester Road; Cann Hall's and Leytonstone's posters; and
+  // Woodford's list. Listed on
+  // /christmas as well as the events page, through `season`.
+  {
+    slug: "christmas-2026-winchester-road-pop-up-nativity",
+    title: "Pop-up Nativity",
+    category: "Special Services",
+    startDateTime: "2026-12-13T10:30:00",
+    endDateTime: "2026-12-13T11:30:00",
+    churchSlug: "winchester-road",
+    description:
+      "A pop-up nativity for all ages. Come as you are and be part of the Christmas story.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-lighthouse-carols",
+    title: "Carol Service",
+    category: "Special Services",
+    startDateTime: "2026-12-13T11:00:00",
+    endDateTime: "2026-12-13T12:00:00",
+    churchSlug: "lighthouse-walthamstow",
+    description:
+      "A morning of carols to welcome Christmas. Everyone is welcome.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-highams-park-bereavement-service",
+    title: "Churches Together Bereavement Service",
+    category: "Special Services",
+    startDateTime: "2026-12-13T15:00:00",
+    endDateTime: "2026-12-13T16:00:00",
+    churchSlug: "winchester-road",
+    location: "Highams Park Baptist Church, Cavendish Road, Highams Park, E4 9NG",
+    description:
+      "A gentle Churches Together service in Highams Park for anyone remembering someone they love this Christmas. All are welcome.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-winchester-road-favourite-carols",
+    title: "Favourite Carols",
+    category: "Special Services",
+    startDateTime: "2026-12-20T10:30:00",
+    endDateTime: "2026-12-20T11:30:00",
+    churchSlug: "winchester-road",
+    description:
+      "Sing your favourite carols together as Christmas draws near.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-leyton-trinity-nativity-carols",
+    title: "Nativity and Carols",
+    category: "Special Services",
+    startDateTime: "2026-12-20T11:00:00",
+    endDateTime: "2026-12-20T12:00:00",
+    churchSlug: "leyton-trinity",
+    description:
+      "The nativity story and much-loved carols, for all ages.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-winchester-road-lessons-carols",
+    title: "Lessons and Carols",
+    category: "Special Services",
+    startDateTime: "2026-12-20T16:00:00",
+    endDateTime: "2026-12-20T17:00:00",
+    churchSlug: "winchester-road",
+    description:
+      "The Christmas story told in readings and carols.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-lighthouse-christingle",
+    title: "Christingle",
+    category: "Special Services",
+    startDateTime: "2026-12-20T18:00:00",
+    endDateTime: "2026-12-20T19:00:00",
+    churchSlug: "lighthouse-walthamstow",
+    description:
+      "A candlelit Christingle service, a favourite with children and families.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-cann-hall-carol-service",
+    title: "Christmas Eve Carol Service",
+    category: "Special Services",
+    startDateTime: "2026-12-24T17:00:00",
+    endDateTime: "2026-12-24T18:00:00",
+    churchSlug: "cann-hall",
+    description:
+      "Cann Hall warmly invites you to its Christmas Eve carol service.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-lighthouse-midnight-communion",
+    title: "Midnight Communion",
+    category: "Special Services",
+    startDateTime: "2026-12-24T23:30:00",
+    endDateTime: "2026-12-24T23:59:00",
+    churchSlug: "lighthouse-walthamstow",
+    description:
+      "Welcome Christmas Day with Holy Communion at midnight.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-cann-hall-christmas-day",
+    title: "Christmas Day Celebration",
+    category: "Worship",
+    startDateTime: "2026-12-25T09:00:00",
+    endDateTime: "2026-12-25T10:00:00",
+    churchSlug: "cann-hall",
+    description:
+      "Celebrate the birth of Jesus on Christmas morning.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-leyton-trinity-christmas-day",
+    title: "Christmas Day All Age Worship",
+    category: "Worship",
+    startDateTime: "2026-12-25T10:00:00",
+    endDateTime: "2026-12-25T11:00:00",
+    churchSlug: "leyton-trinity",
+    description:
+      "All-age worship to celebrate Christmas Day together.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-winchester-road-christmas-day",
+    title: "Christmas Day All Age Worship",
+    category: "Worship",
+    startDateTime: "2026-12-25T10:30:00",
+    endDateTime: "2026-12-25T11:30:00",
+    churchSlug: "winchester-road",
+    description:
+      "All-age worship to celebrate Christmas Day together.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-leytonstone-carol-service",
+    title: "Carol Service",
+    category: "Special Services",
+    startDateTime: "2026-12-20T11:00:00",
+    endDateTime: "2026-12-20T12:00:00",
+    churchSlug: "leytonstone",
+    description:
+      "Join Leytonstone for a joyful carol service as Christmas draws near.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-leytonstone-christmas-day",
+    title: "Christmas Day Celebration Service",
+    category: "Worship",
+    startDateTime: "2026-12-25T10:00:00",
+    endDateTime: "2026-12-25T11:00:00",
+    churchSlug: "leytonstone",
+    description:
+      "Celebrate the birth of Jesus on Christmas morning.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-leytonstone-watchnight",
+    title: "Watchnight Service",
+    category: "Special Services",
+    startDateTime: "2026-12-31T23:00:00",
+    endDateTime: "2026-12-31T23:59:00",
+    churchSlug: "leytonstone",
+    description:
+      "See in the New Year with prayer and worship.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-woodford-community-christmas-lunch",
+    title: "Community Christmas Lunch",
+    category: "Community",
+    startDateTime: "2026-12-14T12:00:00",
+    endDateTime: "2026-12-14T13:30:00",
+    churchSlug: "woodford",
+    description:
+      "This month's Community Lunch is a Christmas lunch. Please let Kathy know you're coming by Thursday 10 December, on 07710 698373.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-woodford-carol-service",
+    title: "Traditional Carol Service",
+    category: "Special Services",
+    startDateTime: "2026-12-20T10:30:00",
+    endDateTime: "2026-12-20T11:30:00",
+    churchSlug: "woodford",
+    description:
+      "A traditional carol service led by Janet Tweedale.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-woodford-christmas-day",
+    title: "Christmas Day Service",
+    category: "Worship",
+    startDateTime: "2026-12-25T10:00:00",
+    endDateTime: "2026-12-25T11:00:00",
+    churchSlug: "woodford",
+    description:
+      "Christmas morning worship led by Revd Kong Ching Hii.",
+    season: "christmas",
+  },
 ];

@@ -12,6 +12,7 @@ const STATIC_ROUTES = [
   "/churches",
   "/preaching-plan",
   "/events",
+  "/christmas",
   "/news",
   "/venue-hire",
   "/jobs",

@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { NoticeStrip } from "@/components/news/NoticeStrip";
 import { getChurches, getPosts, getNotices, getEvents } from "@/lib/content";
 import { FeaturedEvent } from "@/components/home/FeaturedEvent";
+import { ChristmasPromo } from "@/components/home/ChristmasPromo";
 import { cn } from "@/lib/cn";
 import { BASE_OPEN_GRAPH, HOME_TITLE, SITE_DESCRIPTION } from "@/lib/seo";
 import type { Metadata } from "next";
@@ -58,6 +59,12 @@ export default async function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
       <Hero />
       <FindAChurchBar areas={areas} />
+      <ChristmasPromo
+        services={events
+          .filter((e) => e.season === "christmas")
+          .sort((a, b) => a.startDateTime.localeCompare(b.startDateTime))}
+        churches={churches}
+      />
       {featured && (
         <FeaturedEvent
           event={featured}

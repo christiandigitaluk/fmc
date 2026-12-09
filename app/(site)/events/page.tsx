@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { EventsExplorer } from "@/components/events/EventsExplorer";
 import { getEvents, getChurches } from "@/lib/content";
 
@@ -27,6 +29,15 @@ export default async function EventsPage() {
         From Sunday worship to youth socials and community coffee mornings, there is always something happening
         across the circuit. Add any event straight to your calendar.
       </p>
+      {events.some((e) => e.season === "christmas") && (
+        <Link
+          href="/christmas"
+          className="sticker mb-8 flex items-center justify-between gap-4 rounded-[10px] bg-forest-700 px-5 py-4 font-bold text-white hover:bg-forest-600"
+        >
+          <span>Christmas across the circuit: every carol service, nativity and Christmas Day service in one place</span>
+          <ArrowRight size={18} className="shrink-0" aria-hidden="true" />
+        </Link>
+      )}
       <EventsExplorer events={events} churches={churches} />
     </div>
   );

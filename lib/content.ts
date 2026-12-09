@@ -140,10 +140,15 @@ export async function getEvents(): Promise<CircuitEvent[]> {
     mockEvents,
     ["event"]
   );
-  const cleaned = events.map((e) => cleanStructural(e, ["slug", "churchSlug", "image", "imageDisplay"]));
+  const cleaned = events.map((e) => cleanStructural(e, ["slug", "churchSlug", "image", "imageDisplay", "season"]));
   const resolved = resolveEventOccurrences(cleaned);
   const now = toLocalIso(new Date());
+  // A one-off event at the same church and start time as a recurring one's
+  // next date stands in for it, e.g. a Christmas lunch in place of that
+  // month's community lunch, so the same gathering isn't listed twice.
+  const oneOffs = new Set(resolved.filter((e) => !e.recurrence).map((e) => `${e.churchSlug}|${e.startDateTime}`));
   return resolved
+    .filter((e) => !(e.recurrence && oneOffs.has(`${e.churchSlug}|${e.startDateTime}`)))
     .filter((e) => e.endDateTime >= now)
     .sort((a, b) => a.startDateTime.localeCompare(b.startDateTime));
 }
@@ -183,6 +188,12 @@ const TIMED_BANNERS: { until: string; text: string; href: string; label: string 
     text: "This Saturday, 10am to 3pm: Winchester Road's Christmas Bazaar. Santa's Grotto, homemade cakes, gifts and lunches.",
     href: "/events#christmas-bazaar-winchester-road-2026",
     label: "See the details",
+  },
+  {
+    until: "2027-01-01T00:00:00Z", // after the New Year's Eve watchnight
+    text: "Christmas across the circuit: carols, nativities, Christingles and Christmas Day services at our churches.",
+    href: "/christmas",
+    label: "See the services",
   },
 ];
 

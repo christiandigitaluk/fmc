@@ -83,6 +83,13 @@ export const event = defineType({
       initialValue: "poster",
       hidden: ({ parent }) => !parent?.image,
     }),
+    defineField({
+      name: "season",
+      title: "Seasonal listing",
+      description: "Also list this on a seasonal page, such as Christmas across the circuit (/christmas).",
+      type: "string",
+      options: { list: [{ title: "Advent & Christmas", value: "christmas" }], layout: "radio" },
+    }),
     defineField({ name: "ticketUrl", title: "Ticket link", type: "url" }),
   ],
   preview: {

@@ -129,6 +129,8 @@ export type CircuitEvent = {
    * logo (Messy Church) where there is no poster worth opening.
    */
   imageDisplay?: "poster" | "logo" | null;
+  /** Also listed on a seasonal page: "christmas" puts it on /christmas. */
+  season?: "christmas" | null;
   /** Pixel size of the poster, from the Sanity asset's metadata. */
   imageWidth?: number | null;
   imageHeight?: number | null;

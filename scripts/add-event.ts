@@ -77,6 +77,7 @@ async function main() {
     ...(image ? { image } : {}),
     ...(image && event.imageDisplay ? { imageDisplay: event.imageDisplay } : {}),
     ...(event.ticketUrl ? { ticketUrl: event.ticketUrl } : {}),
+    ...(event.season ? { season: event.season } : {}),
     ...(event.recurrence ? { recurrence: event.recurrence } : {}),
   });
 
