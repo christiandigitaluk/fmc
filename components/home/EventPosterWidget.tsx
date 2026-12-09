@@ -83,6 +83,10 @@ export function EventPosterWidget({
   const [visible, setVisible] = useState(false);
   const [expanded, setExpanded] = useState(false);
   const [when, setWhen] = useState("");
+  // How far to raise the widget so it never sits on the footer's bottom
+  // line (legal links and credits): zero until that line scrolls into view,
+  // then exactly the amount of it showing.
+  const [lift, setLift] = useState(0);
   const storageKey = `event-widget-seen:${id}`;
 
   useEffect(() => {
@@ -104,6 +108,27 @@ export function EventPosterWidget({
     const timer = setTimeout(() => setVisible(true), REVEAL_DELAY_MS);
     return () => clearTimeout(timer);
   }, [startsAt, endsAt, lead, storageKey]);
+
+  useEffect(() => {
+    if (!armed) return;
+    const bar = document.querySelector("[data-footer-bottom]");
+    if (!bar) return;
+    let frame = 0;
+    const measure = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        setLift(Math.max(0, Math.round(window.innerHeight - bar.getBoundingClientRect().top)));
+      });
+    };
+    measure();
+    window.addEventListener("scroll", measure, { passive: true });
+    window.addEventListener("resize", measure);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", measure);
+      window.removeEventListener("resize", measure);
+    };
+  }, [armed]);
 
   useEffect(() => {
     if (!expanded) return;
@@ -139,7 +164,10 @@ export function EventPosterWidget({
     <>
       {armed && !expanded && (
         <div
-          className={`fixed bottom-3 right-3 z-40 sm:bottom-6 sm:right-6 ${
+          // Raised by changing `bottom` rather than transform, which the
+          // entrance animation already uses.
+          style={lift ? { bottom: `calc(var(--widget-gap) + ${lift}px)` } : undefined}
+          className={`fixed bottom-3 right-3 z-40 [--widget-gap:0.75rem] sm:bottom-6 sm:right-6 sm:[--widget-gap:1.5rem] ${
             // `invisible` also takes it out of the tab order and away from
             // screen readers until it is actually revealed.
             visible ? "animate-widget-in" : "pointer-events-none invisible"
@@ -168,7 +196,7 @@ export function EventPosterWidget({
                 />
               </span>
               <span className="min-w-0">
-                <span className="sticker mb-1 inline-flex items-center rounded-full bg-orange-500 px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-wide text-ink-900 sm:text-[10px]">
+                <span className="sticker mb-1 inline-flex items-center whitespace-nowrap rounded-full bg-orange-500 px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-wide text-ink-900 sm:text-[10px]">
                   {badge}
                 </span>
                 <span className="block text-xs font-bold leading-snug text-ink-900">

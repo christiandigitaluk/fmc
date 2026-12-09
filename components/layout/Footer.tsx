@@ -147,7 +147,8 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         </div>
       </div>
 
-      <div className="border-t border-white/15 py-6">
+      {/* data-footer-bottom: the homepage pop-up keeps clear of this line. */}
+      <div data-footer-bottom className="border-t border-white/15 py-6">
         {/* Mobile stacks in DOM order (legal links, copyright, Satsuma
             credit), so the credit reads as a footnote below the copyright
             line rather than competing with it. Desktop uses explicit grid

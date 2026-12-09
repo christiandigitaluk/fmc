@@ -174,22 +174,22 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Leytonstone's Christmas poster, which people asked to see on the
-          site, leading to every church's services. Retires itself after the
-          New Year's Eve watchnight; swap the details (and the id) for the
-          next one. */}
+      {/* The circuit's Christmas poster, leading to every church's services.
+          Retires itself after the New Year's Eve watchnight; swap the details
+          (and the id) for the next one. */}
       <EventPosterWidget
-        id="christmas-2026-leytonstone-poster"
-        badge="Christmas services"
-        lead="This Christmas"
-        title="carols and services across the circuit"
+        id="christmas-across-the-circuit-2026"
+        badge="Christmas"
+        lead=""
+        title="Carols and services across the circuit"
         endsAt="2027-01-01T00:00:00"
         cta={{ label: "See all Christmas services", href: "/christmas" }}
         poster={{
-          src: "/images/christmas-2026-leytonstone-poster.webp",
-          width: 1280,
-          height: 1600,
-          alt: "Leytonstone Methodist Church Christmas services: Carol Service, Sunday 20 December at 11am; Celebration Service, Christmas Day at 10am; Watchnight Service, Thursday 31 December at 11pm. 578 High Road, Leytonstone, London E11 3DA.",
+          src: "/images/news-christmas-across-the-circuit-2026.jpg",
+          thumbnailSrc: "/images/christmas-across-the-circuit-thumb.webp",
+          width: 1600,
+          height: 900,
+          alt: "Christmas across the circuit, 13 to 31 December 2026: carols, nativities, Christingles and Christmas Day worship at Forest Methodist Circuit churches. Everyone's welcome.",
         }}
       />
     </>
