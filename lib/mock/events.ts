@@ -155,8 +155,8 @@ export const events: CircuitEvent[] = [
   },
   // Advent and Christmas 2026. Sent by Revd Stephanie Njeru for Leyton Trinity,
   // Lighthouse and Winchester Road; Cann Hall's, Leytonstone's and Trinity Debden's
-  // posters; and Woodford's list. Listed on
-  // /christmas as well as the events page, through `season`.
+  // posters; Woodford's list; and Loughton's (Jane Gooding) and Shern Hall's lists.
+  // Listed on /christmas as well as the events page, through `season`.
   {
     slug: "christmas-2026-winchester-road-pop-up-nativity",
     title: "Pop-up Nativity",
@@ -391,5 +391,117 @@ export const events: CircuitEvent[] = [
     description:
       "Carols by candlelight for all ages on Christmas Eve. Fun, free and family-friendly.",
     season: "christmas",
+  },
+  {
+    slug: "christmas-2026-loughton-carols-and-coffee",
+    title: "Carols and Coffee",
+    category: "Community",
+    startDateTime: "2026-12-17T11:00:00",
+    endDateTime: "2026-12-17T12:00:00",
+    churchSlug: "loughton",
+    description:
+      "Coffee and a carol singalong with the LMC Singers in Wesley's Café. Everyone is welcome.",
+    image: "/images/christmas-2026-loughton-carols-and-coffee-poster.webp",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-loughton-carols-by-candlelight",
+    title: "Carols by Candlelight",
+    category: "Special Services",
+    startDateTime: "2026-12-20T18:00:00",
+    endDateTime: "2026-12-20T19:00:00",
+    churchSlug: "loughton",
+    description:
+      "An evening of carols by candlelight as Christmas draws near. Everyone is welcome.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-loughton-crib-service",
+    title: "Crib Service",
+    category: "Special Services",
+    startDateTime: "2026-12-24T15:00:00",
+    endDateTime: "2026-12-24T16:00:00",
+    churchSlug: "loughton",
+    description:
+      "The Christmas story told around the crib on Christmas Eve afternoon.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-loughton-midnight-communion",
+    title: "Midnight Communion",
+    category: "Special Services",
+    startDateTime: "2026-12-24T23:30:00",
+    endDateTime: "2026-12-24T23:59:00",
+    churchSlug: "loughton",
+    description:
+      "Welcome Christmas Day with Holy Communion at midnight.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-loughton-christmas-day",
+    title: "Christmas Day Celebration",
+    category: "Worship",
+    startDateTime: "2026-12-25T10:30:00",
+    endDateTime: "2026-12-25T11:30:00",
+    churchSlug: "loughton",
+    description:
+      "Celebrate the birth of Jesus on Christmas morning.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-loughton-carols-in-the-cafe",
+    title: "Carols in the Café",
+    category: "Special Services",
+    startDateTime: "2026-12-27T10:30:00",
+    endDateTime: "2026-12-27T11:30:00",
+    churchSlug: "loughton",
+    description:
+      "Sing carols together in the café on the Sunday after Christmas.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-shern-hall-carol-service",
+    title: "Carol Service",
+    category: "Special Services",
+    startDateTime: "2026-12-20T11:00:00",
+    endDateTime: "2026-12-20T13:00:00",
+    churchSlug: "shern-hall",
+    description:
+      "A carol service, followed by a meal together. Everyone is welcome.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-shern-hall-final-sunday",
+    title: "Final Sunday Service of 2026",
+    category: "Worship",
+    startDateTime: "2026-12-27T11:00:00",
+    endDateTime: "2026-12-27T12:00:00",
+    churchSlug: "shern-hall",
+    description:
+      "Shern Hall's last Sunday service of the year.",
+    season: "christmas",
+  },
+  {
+    slug: "christmas-2026-shern-hall-watchnight",
+    title: "Watchnight Service",
+    category: "Special Services",
+    startDateTime: "2026-12-31T22:30:00",
+    endDateTime: "2026-12-31T23:59:00",
+    churchSlug: "shern-hall",
+    description:
+      "See in the New Year with worship and testimonies.",
+    season: "christmas",
+  },
+  // Not part of the Christmas listing: it opens the new year, so it's on the
+  // events page only.
+  {
+    slug: "covenant-service-shern-hall-2027",
+    title: "Covenant Service",
+    category: "Special Services",
+    startDateTime: "2027-01-03T11:00:00",
+    endDateTime: "2027-01-03T12:00:00",
+    churchSlug: "shern-hall",
+    description:
+      "Begin the new year by renewing our covenant with God, in the Methodist tradition.",
   },
 ];
