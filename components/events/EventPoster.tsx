@@ -51,8 +51,20 @@ export function EventPoster({
         aria-label={`View the poster for ${title}`}
         className="group flex items-center gap-3 text-left sm:flex-col sm:items-end sm:gap-1.5"
       >
-        <span className="relative block h-[84px] w-[60px] shrink-0 rotate-2 overflow-hidden rounded-[6px] border-2 border-ink-900 bg-cream-100 shadow-[3px_3px_0_var(--ink-900)] transition-transform duration-150 group-hover:rotate-0 group-focus-visible:rotate-0">
-          <Image src={src} alt="" fill sizes="120px" className="object-cover object-top" />
+        {/* Shaped to the poster, so a landscape advert reads as itself
+            rather than a sliver cropped from a portrait tile. */}
+        <span
+          className={`relative block shrink-0 rotate-2 overflow-hidden rounded-[6px] border-2 border-ink-900 bg-cream-100 shadow-[3px_3px_0_var(--ink-900)] transition-transform duration-150 group-hover:rotate-0 group-focus-visible:rotate-0 ${
+            landscape ? "h-[60px] w-[107px]" : "h-[84px] w-[60px]"
+          }`}
+        >
+          <Image
+            src={src}
+            alt=""
+            fill
+            sizes={landscape ? "214px" : "120px"}
+            className={`object-cover ${landscape ? "object-center" : "object-top"}`}
+          />
         </span>
         <span className="flex items-center gap-1 text-sm font-semibold text-forest-600 group-hover:text-forest-700">
           <Expand size={14} aria-hidden="true" />
