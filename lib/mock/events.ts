@@ -505,3 +505,24 @@ export const events: CircuitEvent[] = [
       "Begin the new year by renewing our covenant with God, in the Methodist tradition.",
   },
 ];
+
+// Messy Vintage at Loughton, sent by Jane Gooding. Monthly on a Saturday, but
+// on the 1st or 2nd Saturday depending on the month, so each 2027 date is its
+// own entry rather than a recurrence.
+const MESSY_VINTAGE_2027 = [
+  "2027-01-09", "2027-02-13", "2027-03-13", "2027-04-10", "2027-05-08", "2027-06-12",
+  "2027-07-10", "2027-08-07", "2027-09-04", "2027-10-09", "2027-11-13", "2027-12-04",
+];
+events.push(
+  ...MESSY_VINTAGE_2027.map((date): CircuitEvent => ({
+    slug: `messy-vintage-loughton-${date}`,
+    title: "Messy Vintage",
+    category: "Community",
+    startDateTime: `${date}T14:30:00`,
+    endDateTime: `${date}T17:00:00`,
+    churchSlug: "loughton",
+    description:
+      "A gentle, sociable way into worship for people in later life, in the spirit of Messy Church: Christ-centred fellowship, craft, conversation and afternoon tea, once a month on a Saturday afternoon. For more details, contact the Church Office on 020 8502 3071.",
+    image: "/images/messy-vintage-loughton.webp",
+  })),
+);
