@@ -393,6 +393,17 @@ export const events: CircuitEvent[] = [
     season: "christmas",
   },
   {
+    slug: "christmas-2026-south-chingford-christmas-day",
+    title: "Christmas Day Service",
+    category: "Worship",
+    startDateTime: "2026-12-25T10:30:00",
+    endDateTime: "2026-12-25T11:30:00",
+    churchSlug: "south-chingford",
+    description:
+      "Celebrate the birth of Jesus on Christmas morning.",
+    season: "christmas",
+  },
+  {
     slug: "christmas-2026-loughton-carols-and-coffee",
     title: "Carols and Coffee",
     category: "Community",
