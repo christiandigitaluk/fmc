@@ -1,8 +1,7 @@
 # Forest Circuit — Website
 
 A new marketing and CMS-driven site for [Forest Methodist Circuit](https://www.forestcircuit.co.uk/), a team ministry
-of ten Methodist churches across Waltham Forest, Wanstead and Loughton. Built to the circuit's new brand identity —
-"Heaven touching earth" — using Next.js 15 (App Router), TypeScript, Tailwind CSS 4, and Sanity Studio as the
+of ten Methodist churches across Waltham Forest, Wanstead and Loughton. Built to the circuit's new brand identity, using Next.js 15 (App Router), TypeScript, Tailwind CSS 4, and Sanity Studio as the
 headless CMS.
 
 ## Run locally

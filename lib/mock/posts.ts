@@ -57,7 +57,7 @@ export const posts: Post[] = [
       "The events page brings the whole circuit diary into a single view. Community lunches, Messy Church, anniversary services and our new Talks & Learning strand now sit alongside one another, filterable by category and by church, each with a full address and an add to calendar button. If something worth your time is happening at Woodford or Loughton, you should no longer have to hear about it by accident.",
       "The resource hub gathers the documents people ask for again and again: the current preaching plan, the circuit overview map & safeguarding policy. All of them are properly formatted, downloadable, and in one predictable place.",
       "Alongside the site, the circuit now has a proper visual identity. A logo, a defined colour palette, a pair of typefaces and a set of guidelines that carry across print, email signatures, letterheads and newsletters. It means a poster in Chingford and a letter from the circuit office will look as though they come from the same family, because they do.",
-      "A website is only ever as good as what is on it. Please send us your news, your events and your photographs, so that this becomes a genuine shared noticeboard rather than a brochure that sits still. Heaven touching earth, in ten places at once, is a good deal easier to see when we are all looking at the same thing.",
+      "A website is only ever as good as what is on it. Please send us your news, your events and your photographs, so that this becomes a genuine shared noticeboard rather than a brochure that sits still.",
     ],
   },
 ];

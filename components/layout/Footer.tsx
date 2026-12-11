@@ -63,7 +63,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
             <Image src="/images/logo-white.png" alt="" width={96} height={96} className="h-24 w-24" />
           </Link>
           <p className="max-w-xs text-sm text-white/70">
-            Heaven touching earth. A team ministry of ten Methodist churches across Waltham Forest, Wanstead and
+            A team ministry of ten Methodist churches across Waltham Forest, Wanstead and
             Loughton.
           </p>
         </div>

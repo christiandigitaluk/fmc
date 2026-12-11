@@ -30,8 +30,8 @@ export function Hero() {
             Worship, witness, and community wellbeing in East London &amp; Essex.
           </h1>
           <p className="mt-6 max-w-lg text-ink-600" style={{ fontSize: "var(--text-lead)" }}>
-            We are ten Methodist churches across Waltham Forest, Wanstead and Loughton. Heaven touching earth,
-            we warmly invite you to join us.
+            We are ten Methodist churches across Waltham Forest, Wanstead and Loughton,
+            and we warmly invite you to join us.
           </p>
           <div className="mt-9 flex flex-wrap gap-4">
             <Button href="/churches" variant="primary" size="lg">
