@@ -21,13 +21,10 @@ export const posts: Post[] = [
     slug: "norman-grigg-thanksgiving",
     title: "Giving thanks for the Revd Norman Grigg",
     excerpt:
-      "Norman's funeral and service of thanksgiving took place on 1 December. Donations in his memory are warmly welcomed for All We Can.",
+      "Norman's funeral and service of thanksgiving took place on 1 December. We give thanks for his life, his faith and all he gave.",
     body: [
       "Norman was much loved and deeply respected across the Forest Circuit, and we give thanks for his life, his faith and all he gave to so many.",
       "His funeral and a service of thanksgiving celebrating his life took place on Tuesday 1 December, at Walworth Methodist Church in Southwark. Please continue to hold Norman's family in your prayers.",
-      "## Donations in Norman's memory",
-      "In loving memory of the Revd Norman Grigg, donations in lieu of flowers are warmly welcomed for All We Can, the Methodist charity working alongside local communities around the world to tackle poverty and injustice. It is a fitting way to honour Norman's lifelong dedication to faith and global service.",
-      "[Give in Norman's memory on JustGiving](https://www.justgiving.com/page/rev-norman-grigg)",
     ],
     // Was the service notice, with directions and livestream links, until
     // the services on 1 December; now a short tribute. The slug is kept so
